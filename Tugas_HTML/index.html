@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.webp" alt="Logo HSI">
+    <h1>HSI Boarding School Purworejo</h1>
+  <p>Website Profil Sederhana - Kelas X</p>
+ <!-- Checkbox tersembunyi -->
+  <input type="checkbox" id="menu-toggle" />
+  <!-- Label jadi tombol hamburger -->
+  <label for="menu-toggle" class="hamburger">☰</label>
+
+  <nav id="navbar" class="navbar">
+    <a href="index.html" class="active">Beranda</a>
+    <a href="biodata-susulan.html">Biodata</a>
+    <a href="jadwal.html">Jadwal</a>
+    <a href="galeri.html">Galeri</a>
+    <a href="feedback.html">Feedback</a>
+  </nav>
+</header>
+  <div class="container">
+    <div class="card ">
+      <h3>Mukaddimah</h3>
+      <p>
+        Selamat datang di website profil sederhana ini.  
+        Website ini dibuat untuk menampilkan informasi singkat tentang saya sebagai santri di HSI Boarding School Purworejo.  
+        Di dalamnya terdapat biodata lengkap, hobi, serta cita-cita yang ingin saya capai di masa depan.  
+        Semoga website ini dapat memberi gambaran tentang diri saya
+        </p>
+    </div>
+
+    <div class="card ">
+      <h3>MY FAVORITE PICTURE</h3>
+      <img class="foto-favorit" src="https://www.goersapp.com/blog/wp-content/uploads/2024/07/Air-terjun-Terindah-di-Indonesia_11zon.jpg" width="300" alt="Air terjun Indonesia">
+      Saya memilih gambar di atas karena tampilannya <em>aesthetic</em>, <br>kualitasnya <span style="text-decoration: underline;">HD</span>,<br> serta mampu menggambarkan keindahan <strong>bentang alam Indonesia</strong>. <br>Selain itu, gambar ini bukan sesuatu yang <del>nggak jelas</del> <br>melainkan <strong>jelas</strong> dan <em>menarik</em>.
+    </div>
+  </div>
+  <script>
+function toggleMenu() {
+  const nav = document.getElementById('navbar');
+  nav.classList.toggle('show');
+}
+</script>
+
+</body>
+</html>
